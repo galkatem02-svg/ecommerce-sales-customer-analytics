@@ -57,12 +57,23 @@ The SQL analysis covers the following areas:
 
 ## Power BI Dashboard
 
-The interactive dashboard consists of four analytical pages:
+The project includes four interactive dashboard pages developed in Microsoft Power BI.
 
-- Executive Overview
-- Customer Satisfaction
-- Delivery & Logistics
-- Business Performance Insights
+### 1. Executive Overview
+
+![Executive Overview](PowerBI%20dashboard%20screenshots/executive_overview.png)
+
+### 2. Customer Satisfaction
+
+![Customer Satisfaction](PowerBI%20dashboard%20screenshots/customer_satisfaction.png)
+
+### 3. Delivery & Logistics
+
+![Delivery & Logistics](PowerBI%20dashboard%20screenshots/delivery_logistics.png)
+
+### 4. Business Performance Insights
+
+![Business Performance Insights](PowerBI%20dashboard%20screenshots/business_performance.png)
 
 ## Key Business Findings
 
